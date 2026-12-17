@@ -2427,6 +2427,56 @@
       "deviceName": "8.8\u0022 Universal Screen",
       "previewUrl": "previews/evangelion-ui-8014c050.png",
       "packageUrl": "packages/evangelion-ui-8014c050.zip"
+    },
+    {
+      "id": "34009-6bbad818",
+      "name": "34009",
+      "author": "Joe R",
+      "description": "",
+      "deviceModel": "hydroshift-ii-lcd-s",
+      "deviceName": "Hydroshift II LCD-S",
+      "previewUrl": "previews/34009-6bbad818.png",
+      "packageUrl": "packages/34009-6bbad818.zip"
+    },
+    {
+      "id": "blue-alley-33151a94",
+      "name": "blue_alley",
+      "author": "Bosco",
+      "description": "Futuristic samurai in a dark, rainy alley. All the essential stats.",
+      "deviceModel": "universal-screen-8.8-inch",
+      "deviceName": "8.8\u0022 Universal Screen",
+      "previewUrl": "previews/blue-alley-33151a94.png",
+      "packageUrl": "packages/blue-alley-33151a94.zip"
+    },
+    {
+      "id": "ora-99a1bdf2",
+      "name": "ORA",
+      "author": "ccypher",
+      "description": "",
+      "deviceModel": "hydroshift-ii-lcd-s",
+      "deviceName": "Hydroshift II LCD-S",
+      "previewUrl": "previews/ora-99a1bdf2.png",
+      "packageUrl": "packages/ora-99a1bdf2.zip"
+    },
+    {
+      "id": "34004-16ece6f4",
+      "name": "34004",
+      "author": "lint",
+      "description": "",
+      "deviceModel": "hydroshift-ii-lcd-s",
+      "deviceName": "Hydroshift II LCD-S",
+      "previewUrl": "previews/34004-16ece6f4.png",
+      "packageUrl": "packages/34004-16ece6f4.zip"
+    },
+    {
+      "id": "red-skull-175730-195831-141323-themeeditor-imported-20261119-151550-ccb551d2",
+      "name": "RED_SKULL_175730_195831_141323-ThemeEditor-imported_20261119_151550",
+      "author": "Andy",
+      "description": "Game Over !",
+      "deviceModel": "hydroshift-ii-lcd-s",
+      "deviceName": "Hydroshift II LCD-S",
+      "previewUrl": "previews/red-skull-175730-195831-141323-themeeditor-imported-20261119-151550-ccb551d2.png",
+      "packageUrl": "packages/red-skull-175730-195831-141323-themeeditor-imported-20261119-151550-ccb551d2.zip"
     }
   ]
 }
